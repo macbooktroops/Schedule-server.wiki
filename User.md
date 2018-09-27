@@ -189,6 +189,21 @@ Body
 
 | Response | |
 | ------------- | ------------- |
+| Status  | 400 Bad Request |
+| description | FCM Token is null |
+```
+{
+    "message": {
+        "code": 400,
+        "message": [
+            "fcm token is null."
+        ]
+    }
+}
+```
+
+| Response | |
+| ------------- | ------------- |
 | Status  | 401 Unauthorized |
 | description | Authorization token error |
 ```
