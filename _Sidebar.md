@@ -1,1 +1,0 @@
-* [V1](https://github.com/macbooktroops/Schedule-server/wiki/V1)
