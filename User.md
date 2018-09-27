@@ -83,3 +83,72 @@ Body
     }
 }
 ```
+
+2. [SignIn](https://github.com/macbooktroops/Schedule-server/wiki/User#SignIn)
+
+| Request | |
+| ------------- | ------------- |
+| URL  | /users/sign_in |
+| Method  | POST |
+| Header | Accept : application/json <br> Content-Type : application/json |
+Body
+```
+{
+    "user": {
+	"email": "test5@test.com",
+	"password": "asd1234",
+    }
+}
+```
+
+-------------------------------------------------------------
+
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+
+``` 
+{
+    "id": 7,
+    "name": "test6",
+    "email": "test6@test.com",
+    "phone": "01030211717",
+    "birth": "1995-08-18T00:00:00.000Z",
+    "auth_token": "-yxsPsKGpEkA8RrqUZg",
+    "fcm_token": null,
+    "created_at": "2018-09-27T12:05:23.847Z",
+    "updated_at": "2018-09-27T12:05:23.847Z"
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 400 Bad Request |
+| description | Email error |
+```
+{
+    "message": {
+        "code": 400,
+        "message": [
+            "The email is incorrect."
+        ]
+    }
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 400 Bad Request |
+| description | password error |
+```
+{
+    "message": {
+	"code": 400,
+	"message": [
+	    "The password is incorrect."
+	]
+    }
+}
+```
