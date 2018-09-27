@@ -1,1 +1,8 @@
 API List
+
+1. [Holidays API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Holiday#holidays-api)
+2. [User Search API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#user-search-api)
+3. [Friends Search API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Friend#friends-search-api)
+4. [User SignUp API](https://github.com/macbooktroops/Schedule-server/wiki/User#1-signup)
+5. [User SignIn API](https://github.com/macbooktroops/Schedule-server/wiki/User#2-signin)
+6. [User set FCM token API](https://github.com/macbooktroops/Schedule-server/wiki/User#3-set-fcm-token)
