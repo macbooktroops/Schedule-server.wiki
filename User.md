@@ -1,4 +1,4 @@
-1. [SignUp](https://github.com/macbooktroops/Schedule-server/wiki/User#SingUp)
+## 1. SignUp
 
 | Request | |
 | ------------- | ------------- |
@@ -84,7 +84,7 @@ Body
 }
 ```
 
-2. [SignIn](https://github.com/macbooktroops/Schedule-server/wiki/User#SignIn)
+## 2. SignIn
 
 | Request | |
 | ------------- | ------------- |
