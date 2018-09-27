@@ -152,3 +152,52 @@ Body
     }
 }
 ```
+
+## 3. Set FCM Token
+| Request | |
+| ------------- | ------------- |
+| URL  | /v1/fcm_token |
+| Method  | POST |
+| Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
+Body
+```
+{
+    "user": {
+        "fcm_token": "--V_YuJghX3WgiErPjDC"
+    }
+}
+```
+
+-------------------------------------------------------------
+
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+
+``` 
+{
+    "message": {
+        "code": 200,
+        "message": [
+            "Complete!"
+        ]
+    }
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 401 Unauthorized |
+| description | Authorization token error |
+```
+{
+    "message": {
+        "code": 400,
+        "message": [
+            "Unauthorized auth_token."
+        ]
+    }
+}
+```
