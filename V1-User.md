@@ -37,7 +37,6 @@ Body 1
         "id": 4,
         "name": "test4",
         "email": "test4@test.com",
-        "phone": "01099999999",
         "birth": 808704000
     }
 }
