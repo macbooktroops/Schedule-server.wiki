@@ -2,6 +2,7 @@
   * API
     * [V1](https://github.com/macbooktroops/Schedule-server/wiki/V1)
       * [Holiday](https://github.com/macbooktroops/Schedule-server/wiki/V1-Holiday)
+      * [User]()
       * [Friend]()
     * [User](https://github.com/macbooktroops/Schedule-server/wiki/User)
 
