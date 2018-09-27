@@ -1,5 +1,5 @@
   * [Home](https://github.com/macbooktroops/Schedule-server/wiki)
-  * API
+  * [API](https://github.com/macbooktroops/Schedule-server/wiki/API)
     * [V1](https://github.com/macbooktroops/Schedule-server/wiki/V1)
       * [Holiday](https://github.com/macbooktroops/Schedule-server/wiki/V1-Holiday)
       * [User](https://github.com/macbooktroops/Schedule-server/wiki/V1-User)
