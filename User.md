@@ -194,7 +194,7 @@ Body
 ```
 {
     "message": {
-        "code": 400,
+        "code": 401,
         "message": [
             "Unauthorized auth_token."
         ]
