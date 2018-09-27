@@ -1,4 +1,4 @@
-## Holiday
+## Holidays API
 
 | Request | |
 | ------------- | ------------- |
