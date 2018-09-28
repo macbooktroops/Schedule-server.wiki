@@ -47,12 +47,10 @@ Body
 | description | Email alreay error |
 ```
 {
-    "message": {
-        "code": 400,
-        "message": [
-            "Email has already been taken"
-        ]
-    }
+    "code": 400,
+    "message": [
+        "Email has already been taken"
+    ]
 }
 ```
 
@@ -62,12 +60,10 @@ Body
 | description | name alreay error |
 ```
 {
-    "message": {
-	"code": 400,
-	"message": [
-	    "Name has already been taken"
-	]
-    }
+    "code": 400,
+    "message": [
+	"Name has already been taken"
+    ]
 }
 ```
 
@@ -77,10 +73,10 @@ Body
 | description | Header Accept is empty |
 ```
 {
-    "message": {
-	"code": 406,
-	"message": "Not Acceptable, not supports."
-    }
+    "code": 406,
+    "message": [ 
+        "Not Acceptable, not supports." 
+    ]
 }
 ```
 
@@ -129,12 +125,10 @@ Body
 | description | Email error |
 ```
 {
-    "message": {
-        "code": 400,
-        "message": [
-            "The email is incorrect."
-        ]
-    }
+    "code": 400,
+    "message": [
+        "The email is incorrect."
+    ]
 }
 ```
 
@@ -144,12 +138,10 @@ Body
 | description | password error |
 ```
 {
-    "message": {
-	"code": 400,
-	"message": [
-	    "The password is incorrect."
-	]
-    }
+    "code": 400,
+    "message": [
+        "The password is incorrect."
+    ]
 }
 ```
 
@@ -178,12 +170,10 @@ Body
 
 ``` 
 {
-    "message": {
-        "code": 200,
-        "message": [
-            "Complete!"
-        ]
-    }
+    "code": 200,
+    "message": [
+        "Complete!"
+    ]
 }
 ```
 
@@ -193,12 +183,10 @@ Body
 | description | FCM Token is null |
 ```
 {
-    "message": {
-        "code": 400,
-        "message": [
-            "fcm token is null."
-        ]
-    }
+    "code": 400,
+    "message": [
+        "fcm token is null."
+    ]
 }
 ```
 
@@ -208,11 +196,9 @@ Body
 | description | Authorization token error |
 ```
 {
-    "message": {
-        "code": 401,
-        "message": [
-            "Unauthorized auth_token."
-        ]
-    }
+    "code": 401,
+    "message": [
+        "Unauthorized auth_token."
+    ]
 }
 ```
