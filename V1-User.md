@@ -47,12 +47,11 @@ Body 1
 | description | Not Found Error |
 ```
 {
-    "message": {
-        "code": 404,
-        "message": [
-            "Not found user."
-        ]
-    }
+    "code": 404,
+    "message": [
+        "Not found user."
+    ]
+
 }
 ```
 
@@ -62,11 +61,9 @@ Body 1
 | description | Authorization token error |
 ```
 {
-    "message": {
-        "code": 401,
-        "message": [
-            "Unauthorized auth_token."
-        ]
-    }
+    "code": 401,
+    "message": [
+        "Unauthorized auth_token."
+    ]
 }
 ```
