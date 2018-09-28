@@ -43,12 +43,10 @@
 | description | Authorization token error |
 ```
 {
-    "message": {
-        "code": 401,
-        "message": [
-            "Unauthorized auth_token."
-        ]
-    }
+    "code": 401,
+    "message": [
+        "Unauthorized auth_token."
+    ]
 }
 ```
 
@@ -106,10 +104,10 @@ Body
 | description | No have users id |
 ```
 {
-    "message": {
-        "code": 400,
-        "message": "No have users id"
-    }
+    "code": 400,
+    "message": [
+        "No have users id"
+    ]
 }
 ```
 
@@ -119,11 +117,9 @@ Body
 | description | Authorization token error |
 ```
 {
-    "message": {
-        "code": 401,
-        "message": [
-            "Unauthorized auth_token."
-        ]
-    }
+    "code": 401,
+    "message": [
+       "Unauthorized auth_token."
+    ]
 }
 ```
