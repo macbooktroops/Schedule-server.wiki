@@ -54,7 +54,8 @@ Body
 {
 	"title": "오늘창업허브 ㅋㅋ",
 	"start_time": "2018-09-30 13:00:00",
-	"content": "adasdsadasdadsadasadasd"
+	"content": "adasdsadasdadsadasadasd",
+        "user_ids" [ 2, 3 ]
 }
 ```
 
@@ -69,7 +70,19 @@ Body
 {
     "id": 11,
     "title": "오늘창업허브 ㅋㅋ",
-    "start_time": "2018-09-30T13:00:00.000Z"
+    "start_time": "2018-09-30T13:00:00.000Z",
+    "user": [
+        {
+            "id": 2,
+            "name": "test2",
+            "email": "test2@test.com"
+        },
+        {
+            "id": 3,
+            "name": "test3",
+            "email": "test3@test.com"
+        }
+    ]
 }
 
 ```
