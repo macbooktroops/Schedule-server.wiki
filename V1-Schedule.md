@@ -18,12 +18,16 @@
     {
         "id": 1,
         "title": "오늘창업허브 ㅋㅋ",
-        "start_time": "2018-09-30 13:00:00"
+        "start_time": "2018-09-30 13:00:00",
+        "latitude": 37.6237604,
+        "longitude": 126.9218479
     },
     {
         "id": 2,
         "title": "오늘창업허브 ㅋㅋ",
         "start_time": "2018-09-30 13:00:00"
+        "latitude": 37.6237604,
+        "longitude": 126.9218479
     }
 ]
 ```
@@ -55,6 +59,8 @@ Body
 	"title": "오늘창업허브 ㅋㅋ",
 	"start_time": "2018-09-30 13:00:00",
 	"content": "adasdsadasdadsadasadasd",
+	"latitude": 37.6237604,
+	"longitude": 126.9218479,
         "user_ids" [ 2, 3 ]
 }
 ```
@@ -71,6 +77,8 @@ Body
     "id": 11,
     "title": "오늘창업허브 ㅋㅋ",
     "start_time": "2018-09-30T13:00:00.000Z",
+    "latitude": 37.6237604,
+    "longitude": 126.9218479,
     "user": [
         {
             "id": 2,
