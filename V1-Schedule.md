@@ -298,3 +298,68 @@ Body
     ]
 }
 ```
+
+## 5. Delete Schedule API
+
+| Request | |
+| ------------- | ------------- |
+| URL  | /v1/schedule/1 |
+| Method  | DELETE |
+| Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
+| Paramter | 1 |
+
+-------------------------------------------------------------
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+
+``` 
+{
+    "code": 200,
+    "message": [
+        "Delete Complete!"
+    ]
+}
+
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 401 Unauthorized |
+| description | Authorization token error |
+```
+{
+    "code": 401,
+    "message": [
+       "Unauthorized auth_token."
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 403 Forbidden |
+| description | not have permission |
+```
+{
+    "code": 403,
+    "message": [
+       "Do not delete."
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 404 Not Found |
+| description | Not found schedule |
+```
+{
+    "code": 404,
+    "message": [
+       "Not found schedule."
+    ]
+}
+```
