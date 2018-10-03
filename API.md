@@ -11,3 +11,4 @@ API List
 9. [New Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#2-new-schedule-api)
 10. [Detail Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#3-schedule-detail-api)
 11. [Update Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#4-update-schedule-api)
+12. [Delete Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#5-delete-schedule-api)
