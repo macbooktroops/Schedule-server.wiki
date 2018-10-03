@@ -25,12 +25,14 @@
             {
                 "id": 2,
                 "name": "test2",
-                "email": "test2@test.com"
+                "email": "test2@test.com",
+                "arrive": false
             },
             {
                  "id": 3,
                 "name": "test3",
-                "email": "test3@test.com"
+                "email": "test3@test.com",
+                "arrive": false
             }
         ]
     },
@@ -44,12 +46,14 @@
             {
                 "id": 2,
                 "name": "test2",
-                "email": "test2@test.com"
+                "email": "test2@test.com",
+                "arrive": false
             },
             {
                  "id": 3,
                 "name": "test3",
-                "email": "test3@test.com"
+                "email": "test3@test.com",
+                "arrive": false
             }
         ]
     }
@@ -128,6 +132,65 @@ Body
     "code": 401,
     "message": [
        "Unauthorized auth_token."
+    ]
+}
+```
+
+## 3. Schedule Detail API
+
+| Request | |
+| ------------- | ------------- |
+| URL  | /v1/schedule/1 |
+| Method  | GET |
+| Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
+| Paramter | 1 |
+
+-------------------------------------------------------------
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+
+``` 
+{
+    "id": 1,
+    "title": "오늘창업허브 ㅋㅋ",
+    "start_time": "2018-09-30 13:00:00",
+    "latitude": 37.6237604,
+    "longitude": 126.9218479,
+    "user": [
+        {
+            "id": 5,
+            "name": "test2",
+            "email": "test2@test.com",
+            "arrive": false
+        },
+        {
+            "id": 6,
+            "name": "test3",
+            "email": "test3@test.com",
+            "arrive": false
+        },
+        {
+            "id": 1,
+            "name": "test",
+            "email": "test@test.com",
+            "arrive": true
+        }
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 406 Not Acceptable |
+| description | html not support error |
+```
+{
+    "code": 406,
+    "message": [
+        "Not Acceptable, not supports."
     ]
 }
 ```
