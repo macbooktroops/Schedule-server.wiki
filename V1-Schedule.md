@@ -1,4 +1,4 @@
-## 1. Schedule Search API
+## 1. Search Schedules API
 
 | Request | |
 | ------------- | ------------- |
@@ -104,7 +104,7 @@ Body
 {
     "id": 11,
     "title": "오늘창업허브 ㅋㅋ",
-    "start_time": "2018-09-30T13:00:00.000Z",
+    "start_time": "2018-10-01 13:00:00",
     "latitude": 37.6237604,
     "longitude": 126.9218479,
     "user": [
@@ -136,7 +136,7 @@ Body
 }
 ```
 
-## 3. Schedule Detail API
+## 3. Detail Schedule API
 
 | Request | |
 | ------------- | ------------- |
@@ -191,6 +191,110 @@ Body
     "code": 406,
     "message": [
         "Not Acceptable, not supports."
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 404 Not Found |
+| description | Not found schedule |
+```
+{
+    "code": 404,
+    "message": [
+       "Not found schedule."
+    ]
+}
+```
+
+## 4. Update Schedule API
+
+| Request | |
+| ------------- | ------------- |
+| URL  | /v1/schedule/edit/1 |
+| Method  | POST |
+| Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
+| Paramter | 1 |
+
+Body
+```
+{
+	"title": "오늘창업허브",
+	"start_time": "2018-10-01 13:00:00",
+	"content": "내용입니다.",
+	"latitude": 37.6237604,
+	"longitude": 126.9218479
+}
+```
+
+-------------------------------------------------------------
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+
+``` 
+{
+    "id": 1,
+    "title": "오늘창업허브",
+    "start_time": "2018-10-01 13:00:00",
+    "latitude": 37.6237604,
+    "longitude": 126.9218479,
+    "user": [
+        {
+            "id": 2,
+            "name": "test2",
+            "email": "test2@test.com",
+            "arrive": true
+        },
+        {
+            "id": 3,
+            "name": "test3",
+            "email": "test3@test.com",
+            "arrive": true
+        }
+    ]
+}
+
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 401 Unauthorized |
+| description | Authorization token error |
+```
+{
+    "code": 401,
+    "message": [
+       "Unauthorized auth_token."
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 403 Forbidden |
+| description | not have permission |
+```
+{
+    "code": 403,
+    "message": [
+       "Do not update."
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 404 Not Found |
+| description | Not found schedule |
+```
+{
+    "code": 404,
+    "message": [
+       "Not found schedule."
     ]
 }
 ```
