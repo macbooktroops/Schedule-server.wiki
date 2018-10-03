@@ -9,3 +9,4 @@ API List
 7. [User set FCM token API](https://github.com/macbooktroops/Schedule-server/wiki/User#3-set-fcm-token)
 8. [New Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#2-new-schedule-api)
 9. [Schedule Search API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#schedule-api)
+10. [Schedule Detail API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#3-schedule-detail-api)
