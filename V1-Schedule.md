@@ -369,7 +369,7 @@ Body
 | Request | |
 | ------------- | ------------- |
 | URL  | /v1/schedule/1/arrive |
-| Method  | DELETE |
+| Method  | POST |
 | Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
 | Paramter | 1 |
 
