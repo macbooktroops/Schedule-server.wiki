@@ -37,7 +37,8 @@ Body 1
         "id": 4,
         "name": "test4",
         "email": "test4@test.com",
-        "birth": 808704000
+        "birth": 808704000,
+        "is_friend": false
     }
 }
 ```
