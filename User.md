@@ -92,7 +92,7 @@ Body
 {
     "user": {
 	"email": "test5@test.com",
-	"password": "asd1234",
+	"password": "asd1234"
     }
 }
 ```
