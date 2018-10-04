@@ -1,7 +1,7 @@
 API List
 
 1. [Holidays API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Holiday#holidays-api)
-2. [User Search API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#user-search-api)
+2. [User Search API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#1-user-search-api)
 3. [Friends Search API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Friend#friends-search-api)
 4. [New Friend API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Friend#2-new-friend-api)
 5. [User SignUp API](https://github.com/macbooktroops/Schedule-server/wiki/User#1-signup)
@@ -13,3 +13,6 @@ API List
 11. [Update Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#4-update-schedule-api)
 12. [Delete Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#5-delete-schedule-api)
 13. [Arrive Schedule API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Schedule#6-arrive-schedule-api)
+14. [Find User Email API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#2-find-user-email-api)
+15. [Find User Password API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#3-find-user-password-api)
+16. [Reset User Password API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#4-reset-user-password-api)
