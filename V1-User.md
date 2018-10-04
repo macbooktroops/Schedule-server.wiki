@@ -69,7 +69,7 @@ Body 2
 }
 ```
 
-## 2. User Find Email API
+## 2. Find User Email API
 
 | Request | |
 | ------------- | ------------- |
@@ -115,7 +115,7 @@ Body 2
 }
 ```
 
-## 3. User Find Password API
+## 3. Find User Password API
 
 | Request | |
 | ------------- | ------------- |
@@ -159,7 +159,7 @@ Body 2
 }
 ```
 
-## 4. User New Password API
+## 4. Reset User Password API
 
 | Request | |
 | ------------- | ------------- |
