@@ -16,3 +16,4 @@ API List
 14. [Find User Email API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#2-find-user-email-api)
 15. [Find User Password API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#3-find-user-password-api)
 16. [Reset User Password API](https://github.com/macbooktroops/Schedule-server/wiki/V1-User#4-reset-user-password-api)
+17. [Assent Friend API](https://github.com/macbooktroops/Schedule-server/wiki/V1-Friend#3-friends-assent-api)
