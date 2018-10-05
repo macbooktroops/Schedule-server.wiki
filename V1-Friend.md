@@ -121,3 +121,64 @@ Body
     ]
 }
 ```
+
+## 3. Friends Assent API
+
+| Request | |
+| ------------- | ------------- |
+| URL  | /v1/friends/4/consent |
+| Method  | GET |
+| Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
+| Paramter | 4 |
+
+-------------------------------------------------------------
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+
+``` 
+{
+    "answer": false,
+    "answered_at": "2018-09-30 13:00:00"
+}
+```
+| Response | |
+| ------------- | ------------- |
+| Status  | 200 OK |
+| description | Complete |
+```
+{
+    "code": 200,
+    "message": [
+        "Complete!"
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 401 Unauthorized |
+| description | Authorization token error |
+```
+{
+    "code": 401,
+    "message": [
+        "Unauthorized auth_token."
+    ]
+}
+```
+
+| Response | |
+| ------------- | ------------- |
+| Status  | 404 Not Found |
+| description | Not found friend |
+```
+{
+    "code": 401,
+    "message": [
+        "Not Found Friend."
+    ]
+}
+```
