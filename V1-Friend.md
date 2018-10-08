@@ -76,24 +76,17 @@ Body
         "id": 2,
         "name": "test2",
         "email": "test2@test.com",
-        "birth": 808704000
+        "birth": "1995-08-18T00:00:00.000Z",
+        "assent": true
     },
     {
         "id": 3,
         "name": "test3",
         "email": "test3@test.com",
-        "birth": 808704000
+        "birth": "1995-08-18T00:00:00.000Z",
+        "assent": false
     }
 ]
-```
-
-| Response | |
-| ------------- | ------------- |
-| Status  | 200 OK |
-| description | Complete |
-
-``` 
-[]
 ```
 
 | Response | |
