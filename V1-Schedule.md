@@ -18,6 +18,7 @@
     {
         "id": 1,
         "title": "오늘창업허브 ㅋㅋ",
+        "state" : 0,
         "start_time": "2018-09-30 13:00:00",
         "latitude": 37.6237604,
         "longitude": 126.9218479,
@@ -39,6 +40,7 @@
     {
         "id": 2,
         "title": "오늘창업허브 ㅋㅋ",
+        "state" : 0,
         "start_time": "2018-09-30 13:00:00"
         "latitude": 37.6237604,
         "longitude": 126.9218479,
@@ -85,6 +87,7 @@ Body
 ```
 {
 	"title": "오늘창업허브 ㅋㅋ",
+        "state" : 0,
 	"start_time": "2018-09-30 13:00:00",
 	"content": "adasdsadasdadsadasadasd",
 	"latitude": 37.6237604,
@@ -104,6 +107,7 @@ Body
 {
     "id": 11,
     "title": "오늘창업허브 ㅋㅋ",
+    "state" : 0,
     "start_time": "2018-10-01 13:00:00",
     "latitude": 37.6237604,
     "longitude": 126.9218479,
@@ -156,6 +160,7 @@ Body
 {
     "id": 1,
     "title": "오늘창업허브 ㅋㅋ",
+    "state" : 0,
     "start_time": "2018-09-30 13:00:00",
     "latitude": 37.6237604,
     "longitude": 126.9218479,
@@ -221,6 +226,7 @@ Body
 ```
 {
 	"title": "오늘창업허브",
+        "state" : 0,
 	"start_time": "2018-10-01 13:00:00",
 	"content": "내용입니다.",
 	"latitude": 37.6237604,
@@ -239,6 +245,7 @@ Body
 {
     "id": 1,
     "title": "오늘창업허브",
+    "state" : 0,
     "start_time": "2018-10-01 13:00:00",
     "latitude": 37.6237604,
     "longitude": 126.9218479,
