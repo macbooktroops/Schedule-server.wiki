@@ -120,16 +120,11 @@ Body
 | Request | |
 | ------------- | ------------- |
 | URL  | /v1/friends/4/consent |
-| Method  | GET |
+| Method  | POST |
 | Header | Accept : application/json <br> Content-Type : application/json <br> Authorization : ynHzBeEiNP9wcksUi2KH |
 | Paramter | 4 |
 
--------------------------------------------------------------
-
-| Response | |
-| ------------- | ------------- |
-| Status  | 200 OK |
-| description | Complete |
+body
 
 ``` 
 {
